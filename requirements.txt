@@ -1,0 +1,5 @@
+﻿chromadb
+scikit-learn
+pandas
+streamlit
+numpy
