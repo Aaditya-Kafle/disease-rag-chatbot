@@ -1,0 +1,13 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+.env
+embeddings/
+*.pkl
+*.json
+.streamlit/
+test_api.py
+debug.py
+test_retriever.py
+test_data.py
